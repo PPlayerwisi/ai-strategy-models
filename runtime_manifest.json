@@ -320,18 +320,6 @@
       "size_bytes": 1098525
     },
     {
-      "agent_id": "np_7ed6f2e842ac",
-      "name": "Astra",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 11,
-      "rating": 1072.05,
-      "rating_deviation": 239.86882447468588,
-      "filename": "np_7ed6f2e842ac.npz",
-      "sha256": "8ee94cb59e546b1f83700912fa02cb710fac6277e1f98402667cce8ef17fa0a1",
-      "size_bytes": 1109466
-    },
-    {
       "agent_id": "np_500c4148c26b",
       "name": "Zephyr",
       "training_group": "4p",
@@ -611,8 +599,21 @@
       "sha256": "e83d9e3a1c14f9ee0b8d4252c1c7de4de68e38449c7666ddb063d9c17555cde5",
       "size_bytes": 1111737,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_812f166ba134.npz"
+    },
+    {
+      "agent_id": "np_7ed6f2e842ac",
+      "name": "Astra",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 12,
+      "rating": 1072.05,
+      "rating_deviation": 239.86882447468588,
+      "filename": "np_7ed6f2e842ac.npz",
+      "sha256": "32622a7cec3203699eca4fb2261468379e7f68fe9250e6cdb312526c77f7e1fa",
+      "size_bytes": 1110001,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_7ed6f2e842ac.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798211247
+  "updated_at": 1798211633
 }
