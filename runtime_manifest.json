@@ -428,18 +428,6 @@
       "size_bytes": 1098196
     },
     {
-      "agent_id": "np_049a91d2a826",
-      "name": "Meridian",
-      "training_group": "4p",
-      "training_players": 4,
-      "checkpoint_version": 0,
-      "rating": null,
-      "rating_deviation": null,
-      "filename": "np_049a91d2a826.npz",
-      "sha256": "a40807e0ad194b6b2a58904c64502bd4da2058fc6d8f9f3a7c81627f5afec4ee",
-      "size_bytes": 1098309
-    },
-    {
       "agent_id": "np_a882c2b60e2e",
       "name": "Comet",
       "training_group": "4p",
@@ -607,8 +595,21 @@
       "sha256": "e0bc8eb660f9fcb8a615654ee4b2fb2890ed37253d7590a679e573f97ab80e18",
       "size_bytes": 1103501,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_b3a5e9d59b66.npz"
+    },
+    {
+      "agent_id": "np_049a91d2a826",
+      "name": "Meridian",
+      "training_group": "4p",
+      "training_players": 4,
+      "checkpoint_version": 1,
+      "rating": null,
+      "rating_deviation": null,
+      "filename": "np_049a91d2a826.npz",
+      "sha256": "4864fc8968ca2ae234e8d38662cc44f5c1f2521143c65d2bd15b37822a462b77",
+      "size_bytes": 1101098,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_049a91d2a826.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798208236
+  "updated_at": 1798208945
 }
