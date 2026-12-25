@@ -618,15 +618,15 @@
       "name": "Orion",
       "training_group": "1v1",
       "training_players": 2,
-      "checkpoint_version": 24,
-      "rating": 1519.15,
-      "rating_deviation": 102.89700040886169,
+      "checkpoint_version": 26,
+      "rating": 1519.55,
+      "rating_deviation": 82.02498735762457,
       "filename": "np_812f166ba134.npz",
-      "sha256": "81c04b07c27ea01cb8fe5d0ee881c4e4a2f4a3f490096d5d31d29601318494de",
-      "size_bytes": 1113913,
+      "sha256": "92089e81636e979a11654efb66cee06b729eb1309cf6832f9e5b4184a3cd6010",
+      "size_bytes": 1114444,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_812f166ba134.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798228241
+  "updated_at": 1798229945
 }
