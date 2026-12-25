@@ -32,18 +32,6 @@
       "size_bytes": 1113531
     },
     {
-      "agent_id": "np_bf214edc8dd8",
-      "name": "Echo",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 2,
-      "rating": 1229.85,
-      "rating_deviation": 291.9461889193069,
-      "filename": "np_bf214edc8dd8.npz",
-      "sha256": "c3501f383337aea7ed3212826de83d2779e0bd975ca14965387baacd4a96c8f0",
-      "size_bytes": 1105070
-    },
-    {
       "agent_id": "np_284cd6d65918",
       "name": "Rune",
       "training_group": "1v1",
@@ -615,8 +603,21 @@
       "sha256": "9f030ad9d0fa19f1c2bab181373752745c11ae6faef2d2d54761cad1dbca1a84",
       "size_bytes": 1104291,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_cc086913b484.npz"
+    },
+    {
+      "agent_id": "np_bf214edc8dd8",
+      "name": "Echo",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 3,
+      "rating": 1245.83,
+      "rating_deviation": 287.5669960855173,
+      "filename": "np_bf214edc8dd8.npz",
+      "sha256": "0428c6828c40b7087fee0abc86425e58d9a95a43eef7246f5e958cc51b8de29f",
+      "size_bytes": 1106126,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_bf214edc8dd8.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798212784
+  "updated_at": 1798213029
 }
