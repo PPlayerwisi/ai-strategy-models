@@ -104,18 +104,6 @@
       "size_bytes": 1103031
     },
     {
-      "agent_id": "np_5b5ab7b1f236",
-      "name": "Rook",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 2,
-      "rating": 1214.76,
-      "rating_deviation": 291.9461889193069,
-      "filename": "np_5b5ab7b1f236.npz",
-      "sha256": "39807a89c191385b80c07c7d8bc57d1c71e3a677c87faaa80dd352d25bd550b0",
-      "size_bytes": 1103757
-    },
-    {
       "agent_id": "np_cc086913b484",
       "name": "Kestrel",
       "training_group": "1v1",
@@ -612,8 +600,21 @@
       "sha256": "32622a7cec3203699eca4fb2261468379e7f68fe9250e6cdb312526c77f7e1fa",
       "size_bytes": 1110001,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_7ed6f2e842ac.npz"
+    },
+    {
+      "agent_id": "np_5b5ab7b1f236",
+      "name": "Rook",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 3,
+      "rating": 1214.76,
+      "rating_deviation": 291.9461889193069,
+      "filename": "np_5b5ab7b1f236.npz",
+      "sha256": "7ea28049faa1e43c7cfe5320edc105adf127587328d9c93660177838cdfcda39",
+      "size_bytes": 1104786,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_5b5ab7b1f236.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798211633
+  "updated_at": 1798211872
 }
