@@ -104,18 +104,6 @@
       "size_bytes": 1101513
     },
     {
-      "agent_id": "np_f54285d9ec00",
-      "name": "Kairo",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 1,
-      "rating": 1192.9,
-      "rating_deviation": 305.48797440680204,
-      "filename": "np_f54285d9ec00.npz",
-      "sha256": "aa0a5b1d74f1f03ee7692bc1f1c4519f24326dacb3e76de37591f9a031bf3ef5",
-      "size_bytes": 1101602
-    },
-    {
       "agent_id": "np_f4cbd59b1daa",
       "name": "Juno",
       "training_group": "1v1",
@@ -623,8 +611,21 @@
       "sha256": "7b9997f3e82535e99f42e80954b5f99a430695d6e1cbf9844e61c1a55ece3ca6",
       "size_bytes": 1105339,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_70dac4091cb9.npz"
+    },
+    {
+      "agent_id": "np_f54285d9ec00",
+      "name": "Kairo",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 2,
+      "rating": 1159.5,
+      "rating_deviation": 296.3920699688395,
+      "filename": "np_f54285d9ec00.npz",
+      "sha256": "88053134742b93ca597c073313e99225e655e3a1484d6acea73553b7c6ed529a",
+      "size_bytes": 1102375,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_f54285d9ec00.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798216193
+  "updated_at": 1798217186
 }
