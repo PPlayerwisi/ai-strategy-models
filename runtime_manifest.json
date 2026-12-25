@@ -176,18 +176,6 @@
       "size_bytes": 1101518
     },
     {
-      "agent_id": "np_c5e3a693980b",
-      "name": "Pioneer",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 1,
-      "rating": 1165.62,
-      "rating_deviation": 310.1400755399006,
-      "filename": "np_c5e3a693980b.npz",
-      "sha256": "4c75754e0bcba2a9ae76a2da4259c8c0cda4757fce33f90e2e06d345534508ca",
-      "size_bytes": 1101501
-    },
-    {
       "agent_id": "np_407906806a60",
       "name": "Mosaic",
       "training_group": "1v1",
@@ -620,8 +608,21 @@
       "sha256": "114f934f70fe1f6ae48e4f679bc61ed00649d75c0fbc7e65cc22b2c3d028096d",
       "size_bytes": 1105761,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_ee318525cecd.npz"
+    },
+    {
+      "agent_id": "np_c5e3a693980b",
+      "name": "Pioneer",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 3,
+      "rating": 1132.24,
+      "rating_deviation": 300.9056547907,
+      "filename": "np_c5e3a693980b.npz",
+      "sha256": "2e4cbbafbc9ae92dd7ba0feccd33c9e5028cb03046e8641a1845113dbffbb9a5",
+      "size_bytes": 1102167,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_c5e3a693980b.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798214115
+  "updated_at": 1798215445
 }
