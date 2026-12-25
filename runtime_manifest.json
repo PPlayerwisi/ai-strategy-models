@@ -320,18 +320,6 @@
       "size_bytes": 1101647
     },
     {
-      "agent_id": "np_c80eebaa31dd",
-      "name": "Lumen",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 1,
-      "rating": 1126.51,
-      "rating_deviation": 310.1400755399006,
-      "filename": "np_c80eebaa31dd.npz",
-      "sha256": "7368335942045be2446aa1150578b64bafb34824983dd77b5e7b5a91f5c39744",
-      "size_bytes": 1101859
-    },
-    {
       "agent_id": "np_263b0e7951bc",
       "name": "Morrow",
       "training_group": "1v1",
@@ -608,8 +596,21 @@
       "sha256": "7d727ed7ad28699ba9a25f4fc465f31be3e697804f746f2bee8928db4c4187f2",
       "size_bytes": 1101563,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_049a91d2a826.npz"
+    },
+    {
+      "agent_id": "np_c80eebaa31dd",
+      "name": "Lumen",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 2,
+      "rating": 1126.51,
+      "rating_deviation": 310.1400755399006,
+      "filename": "np_c80eebaa31dd.npz",
+      "sha256": "277bf867859f7213f7fbef75eecf2888d965e1afc26e40261f16c6360d275016",
+      "size_bytes": 1101883,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_c80eebaa31dd.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798209087
+  "updated_at": 1798209976
 }
