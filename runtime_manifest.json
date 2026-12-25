@@ -92,18 +92,6 @@
       "size_bytes": 1103031
     },
     {
-      "agent_id": "np_cc086913b484",
-      "name": "Kestrel",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 2,
-      "rating": 1213.77,
-      "rating_deviation": 279.004688777071,
-      "filename": "np_cc086913b484.npz",
-      "sha256": "e61a2937131c9b84a03ff7e5a50c6737385cf331046212ccfb74d019d9c8b92c",
-      "size_bytes": 1103614
-    },
-    {
       "agent_id": "np_839f0638e1e1",
       "name": "Nexus",
       "training_group": "1v1",
@@ -614,8 +602,21 @@
       "sha256": "e6db58b70e9d109173a3ec025c0770e6040fb154c2a603ff62ba1d1be7659c17",
       "size_bytes": 1105841,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_45e7229e0e3a.npz"
+    },
+    {
+      "agent_id": "np_cc086913b484",
+      "name": "Kestrel",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 3,
+      "rating": 1213.77,
+      "rating_deviation": 279.004688777071,
+      "filename": "np_cc086913b484.npz",
+      "sha256": "9f030ad9d0fa19f1c2bab181373752745c11ae6faef2d2d54761cad1dbca1a84",
+      "size_bytes": 1104291,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_cc086913b484.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798212514
+  "updated_at": 1798212784
 }
