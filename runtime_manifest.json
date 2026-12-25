@@ -604,11 +604,11 @@
       "rating": 1047.33,
       "rating_deviation": 296.3920699688395,
       "filename": "np_b3a5e9d59b66.npz",
-      "sha256": "7406aeed14fd7b126ea9fd6ba61b959cf35dfb8ec98164e5892445a1ba494e91",
-      "size_bytes": 1103141,
+      "sha256": "e0bc8eb660f9fcb8a615654ee4b2fb2890ed37253d7590a679e573f97ab80e18",
+      "size_bytes": 1103501,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_b3a5e9d59b66.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798208229
+  "updated_at": 1798208233
 }
