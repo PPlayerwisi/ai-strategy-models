@@ -56,18 +56,6 @@
       "size_bytes": 1105648
     },
     {
-      "agent_id": "np_45e7229e0e3a",
-      "name": "Nyx",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 2,
-      "rating": 1225.82,
-      "rating_deviation": 279.004688777071,
-      "filename": "np_45e7229e0e3a.npz",
-      "sha256": "643697203aaf1331b0ee38731262c120343d06459b4dbf1349ed61c15147d708",
-      "size_bytes": 1104631
-    },
-    {
       "agent_id": "np_9f94a9138641",
       "name": "Cipher",
       "training_group": "1v1",
@@ -613,8 +601,21 @@
       "sha256": "7ea28049faa1e43c7cfe5320edc105adf127587328d9c93660177838cdfcda39",
       "size_bytes": 1104786,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_5b5ab7b1f236.npz"
+    },
+    {
+      "agent_id": "np_45e7229e0e3a",
+      "name": "Nyx",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 3,
+      "rating": 1209.86,
+      "rating_deviation": 266.63686430620277,
+      "filename": "np_45e7229e0e3a.npz",
+      "sha256": "e6db58b70e9d109173a3ec025c0770e6040fb154c2a603ff62ba1d1be7659c17",
+      "size_bytes": 1105841,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_45e7229e0e3a.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798211872
+  "updated_at": 1798212514
 }
