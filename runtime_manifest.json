@@ -140,18 +140,6 @@
       "size_bytes": 1103369
     },
     {
-      "agent_id": "np_6ad8ece50247",
-      "name": "Quasar",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 1,
-      "rating": 1181.43,
-      "rating_deviation": 305.48797440680204,
-      "filename": "np_6ad8ece50247.npz",
-      "sha256": "2954a3aec41f9ead29417f21a98e765b0e8c0233f028dd85c9b2b846e3bef9e7",
-      "size_bytes": 1101727
-    },
-    {
       "agent_id": "np_f1556c5b1de9",
       "name": "Nova",
       "training_group": "1v1",
@@ -621,8 +609,21 @@
       "sha256": "2e4cbbafbc9ae92dd7ba0feccd33c9e5028cb03046e8641a1845113dbffbb9a5",
       "size_bytes": 1102167,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_c5e3a693980b.npz"
+    },
+    {
+      "agent_id": "np_6ad8ece50247",
+      "name": "Quasar",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 3,
+      "rating": 1164.46,
+      "rating_deviation": 300.9056547907,
+      "filename": "np_6ad8ece50247.npz",
+      "sha256": "c3d4812e31011706f1a81e3764602b8b7747017c89c833a86b5eb31df35364f2",
+      "size_bytes": 1102623,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_6ad8ece50247.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798215445
+  "updated_at": 1798215661
 }
