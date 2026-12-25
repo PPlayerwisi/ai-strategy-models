@@ -600,14 +600,15 @@
       "name": "Titan",
       "training_group": "1v1",
       "training_players": 2,
-      "checkpoint_version": 5,
+      "checkpoint_version": 6,
       "rating": 1047.33,
       "rating_deviation": 296.3920699688395,
       "filename": "np_b3a5e9d59b66.npz",
-      "sha256": "589766f2b16cdb112cbd194a0c5d93f288f5a7da63059410ede3951316cb60f5",
-      "size_bytes": 1102827
+      "sha256": "7406aeed14fd7b126ea9fd6ba61b959cf35dfb8ec98164e5892445a1ba494e91",
+      "size_bytes": 1103141,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_b3a5e9d59b66.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798203733
+  "updated_at": 1798208226
 }
