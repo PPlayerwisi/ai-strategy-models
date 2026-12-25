@@ -618,15 +618,15 @@
       "name": "Vega",
       "training_group": "1v1",
       "training_players": 2,
-      "checkpoint_version": 26,
-      "rating": 1261.39,
-      "rating_deviation": 116.1215624275821,
+      "checkpoint_version": 27,
+      "rating": 1271.95,
+      "rating_deviation": 114.37973899116837,
       "filename": "np_2e019b24bf52.npz",
-      "sha256": "bc6b2985037677a405b6dca6c80d2eb5f1ca1376c54fc8ecf6246cb4c0c2a176",
-      "size_bytes": 1115738,
+      "sha256": "cf1c280a1b88c611f1e99b7836c00acea347414975e49d0e842761127b4fe0e7",
+      "size_bytes": 1115900,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_2e019b24bf52.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798230338
+  "updated_at": 1798231392
 }
