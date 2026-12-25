@@ -500,18 +500,6 @@
       "size_bytes": 1098324
     },
     {
-      "agent_id": "np_0ef09af8b0fc",
-      "name": "Monarch",
-      "training_group": "4p",
-      "training_players": 4,
-      "checkpoint_version": 0,
-      "rating": null,
-      "rating_deviation": null,
-      "filename": "np_0ef09af8b0fc.npz",
-      "sha256": "d2bca1e257311cf2a519fa15a5666f511b7c79a5e1c8170506cf6dddeed466c8",
-      "size_bytes": 1098471
-    },
-    {
       "agent_id": "np_d101708cb61e",
       "name": "Talon",
       "training_group": "4p",
@@ -609,8 +597,21 @@
       "sha256": "277bf867859f7213f7fbef75eecf2888d965e1afc26e40261f16c6360d275016",
       "size_bytes": 1101883,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_c80eebaa31dd.npz"
+    },
+    {
+      "agent_id": "np_0ef09af8b0fc",
+      "name": "Monarch",
+      "training_group": "4p",
+      "training_players": 4,
+      "checkpoint_version": 1,
+      "rating": null,
+      "rating_deviation": null,
+      "filename": "np_0ef09af8b0fc.npz",
+      "sha256": "d00cf24400e7b1d3956663999dab50830fe11e8a1bb54b54e2b001822406b545",
+      "size_bytes": 1101019,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_0ef09af8b0fc.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798209984
+  "updated_at": 1798210719
 }
