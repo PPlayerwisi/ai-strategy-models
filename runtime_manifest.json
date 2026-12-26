@@ -92,18 +92,6 @@
       "size_bytes": 1105337
     },
     {
-      "agent_id": "np_79c600ac36fd",
-      "name": "Vanta",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 2,
-      "rating": 1159.32,
-      "rating_deviation": 300.9056547907,
-      "filename": "np_79c600ac36fd.npz",
-      "sha256": "8ee739914c613869a0afe6213e33e0ace26259d18216a9eca829c11dcc9c6f48",
-      "size_bytes": 1104680
-    },
-    {
       "agent_id": "np_500c4148c26b",
       "name": "Zephyr",
       "training_group": "4p",
@@ -630,8 +618,21 @@
       "sha256": "e550384ef24b4420bf20da542a3265cfd269c895e2bfa440e7adea3f992f1326",
       "size_bytes": 1103449,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_021030631f92.npz"
+    },
+    {
+      "agent_id": "np_79c600ac36fd",
+      "name": "Vanta",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 4,
+      "rating": 1159.15,
+      "rating_deviation": 283.25349114423454,
+      "filename": "np_79c600ac36fd.npz",
+      "sha256": "03c071147da33d1c49ecf781f7eff79b23b265696b75f0f656a5e8f095e3256d",
+      "size_bytes": 1107935,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_79c600ac36fd.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798298270
+  "updated_at": 1798299456
 }
