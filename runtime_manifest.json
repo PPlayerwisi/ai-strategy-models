@@ -92,18 +92,6 @@
       "size_bytes": 1103369
     },
     {
-      "agent_id": "np_f1556c5b1de9",
-      "name": "Nova",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 12,
-      "rating": 1174.9,
-      "rating_deviation": 222.41033245597228,
-      "filename": "np_f1556c5b1de9.npz",
-      "sha256": "d380fe4e63e45d26b4fa8260c469c9a70c1735b96993fc9ca509a5ed567aaf74",
-      "size_bytes": 1108593
-    },
-    {
       "agent_id": "np_021030631f92",
       "name": "Helix",
       "training_group": "1v1",
@@ -626,8 +614,21 @@
       "sha256": "88a40d992505164f5427efc0e4666d737dbad0a6b236bddfc4023da4d9a3708a",
       "size_bytes": 1114726,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_812f166ba134.npz"
+    },
+    {
+      "agent_id": "np_f1556c5b1de9",
+      "name": "Nova",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 26,
+      "rating": 1174.96,
+      "rating_deviation": 215.7880648070957,
+      "filename": "np_f1556c5b1de9.npz",
+      "sha256": "9fb243c8c9bad048f4c7f87ecb40476841b2194e3908705acca50d1de91a8bf1",
+      "size_bytes": 1109885,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_f1556c5b1de9.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798279880
+  "updated_at": 1798281753
 }
