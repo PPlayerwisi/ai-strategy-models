@@ -44,18 +44,6 @@
       "size_bytes": 1103725
     },
     {
-      "agent_id": "np_373f44d64120",
-      "name": "Atlas",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 13,
-      "rating": 1217.83,
-      "rating_deviation": 225.7972918334744,
-      "filename": "np_373f44d64120.npz",
-      "sha256": "64cceffa1ab66135ee464b9ef0402dc83638ee9c10376cc8f087ff9d7fe710c8",
-      "size_bytes": 1112684
-    },
-    {
       "agent_id": "np_9ed24e8da14c",
       "name": "Aegis",
       "training_group": "1v1",
@@ -625,8 +613,21 @@
       "sha256": "cf1c280a1b88c611f1e99b7836c00acea347414975e49d0e842761127b4fe0e7",
       "size_bytes": 1115900,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_2e019b24bf52.npz"
+    },
+    {
+      "agent_id": "np_373f44d64120",
+      "name": "Atlas",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 26,
+      "rating": 1256.46,
+      "rating_deviation": 157.10436827168408,
+      "filename": "np_373f44d64120.npz",
+      "sha256": "1c8d894cf11a9ce30bf76c97bbb89064b1d9ed1bd959313e7e81a75fbf90ff65",
+      "size_bytes": 1113650,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_373f44d64120.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798231392
+  "updated_at": 1798279269
 }
