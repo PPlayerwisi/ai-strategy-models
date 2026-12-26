@@ -297,19 +297,6 @@
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_049a91d2a826.npz"
     },
     {
-      "agent_id": "np_c80eebaa31dd",
-      "name": "Lumen",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 2,
-      "rating": 1126.51,
-      "rating_deviation": 310.1400755399006,
-      "filename": "np_c80eebaa31dd.npz",
-      "sha256": "277bf867859f7213f7fbef75eecf2888d965e1afc26e40261f16c6360d275016",
-      "size_bytes": 1101883,
-      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_c80eebaa31dd.npz"
-    },
-    {
       "agent_id": "np_0ef09af8b0fc",
       "name": "Monarch",
       "training_group": "4p",
@@ -633,8 +620,21 @@
       "sha256": "a8b997b548817739c699d76306fe07c6a61ea0405b7212cb8ba7bbf5e5d2d098",
       "size_bytes": 1105812,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_b3a5e9d59b66.npz"
+    },
+    {
+      "agent_id": "np_c80eebaa31dd",
+      "name": "Lumen",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 3,
+      "rating": 1109.39,
+      "rating_deviation": 305.48797440680204,
+      "filename": "np_c80eebaa31dd.npz",
+      "sha256": "dce7e17905948440bfbc84d91c2ab82f4c1c17a91b2a68aabc906a754951b0d7",
+      "size_bytes": 1105116,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_c80eebaa31dd.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798303940
+  "updated_at": 1798304628
 }
