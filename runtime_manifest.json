@@ -80,18 +80,6 @@
       "size_bytes": 1103369
     },
     {
-      "agent_id": "np_021030631f92",
-      "name": "Helix",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 1,
-      "rating": 1165.74,
-      "rating_deviation": 310.1400755399006,
-      "filename": "np_021030631f92.npz",
-      "sha256": "ba0c8bae5249973dbb8fbc5f1e7e448c22f0de2f2d515fa25106350c15bc2645",
-      "size_bytes": 1101518
-    },
-    {
       "agent_id": "np_407906806a60",
       "name": "Mosaic",
       "training_group": "1v1",
@@ -629,8 +617,21 @@
       "sha256": "234adbcbc665f40b27a49899642151ff8b1847d9258f5d4b96206fc220336642",
       "size_bytes": 1108275,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_ee318525cecd.npz"
+    },
+    {
+      "agent_id": "np_021030631f92",
+      "name": "Helix",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 4,
+      "rating": 1196.47,
+      "rating_deviation": 279.004688777071,
+      "filename": "np_021030631f92.npz",
+      "sha256": "e550384ef24b4420bf20da542a3265cfd269c895e2bfa440e7adea3f992f1326",
+      "size_bytes": 1103449,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_021030631f92.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798296146
+  "updated_at": 1798298270
 }
