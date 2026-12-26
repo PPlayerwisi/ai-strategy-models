@@ -578,19 +578,6 @@
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_f1556c5b1de9.npz"
     },
     {
-      "agent_id": "np_812f166ba134",
-      "name": "Orion",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 31,
-      "rating": 1531.4,
-      "rating_deviation": 60.0,
-      "filename": "np_812f166ba134.npz",
-      "sha256": "28fb14ab0f670e900d647985f2f5172d0ce17f3c0158cba0b8cec47d9bb3e76c",
-      "size_bytes": 1115379,
-      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_812f166ba134.npz"
-    },
-    {
       "agent_id": "np_2e019b24bf52",
       "name": "Vega",
       "training_group": "1v1",
@@ -628,8 +615,21 @@
       "sha256": "740d113f43c86bc4b592f51dbea78b7b7571d4ff0486feea2043d6667d44ac29",
       "size_bytes": 1114421,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_411869bea22b.npz"
+    },
+    {
+      "agent_id": "np_812f166ba134",
+      "name": "Orion",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 34,
+      "rating": 1522.83,
+      "rating_deviation": 60.0,
+      "filename": "np_812f166ba134.npz",
+      "sha256": "71dcaac487d7d1aeb3a258691aedde0b26c3dff0115dd11d9813eb7cfc2a8110",
+      "size_bytes": 1115488,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_812f166ba134.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798287553
+  "updated_at": 1798288470
 }
