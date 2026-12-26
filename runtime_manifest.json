@@ -92,18 +92,6 @@
       "size_bytes": 1105337
     },
     {
-      "agent_id": "np_500c4148c26b",
-      "name": "Zephyr",
-      "training_group": "4p",
-      "training_players": 4,
-      "checkpoint_version": 1,
-      "rating": null,
-      "rating_deviation": null,
-      "filename": "np_500c4148c26b.npz",
-      "sha256": "645467d5c1214f3c944a2e3770c726d014bb9028f9bf308c64b1a0645391e5a6",
-      "size_bytes": 1101538
-    },
-    {
       "agent_id": "np_f2f4bef262d1",
       "name": "Bastion",
       "training_group": "4p",
@@ -632,8 +620,21 @@
       "sha256": "c87dc6b903c20d5848bdda499ed300a8f8b072d2c4e5c26e1f778539931a9f8f",
       "size_bytes": 1105470,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_6ad8ece50247.npz"
+    },
+    {
+      "agent_id": "np_500c4148c26b",
+      "name": "Zephyr",
+      "training_group": "4p",
+      "training_players": 4,
+      "checkpoint_version": 2,
+      "rating": null,
+      "rating_deviation": null,
+      "filename": "np_500c4148c26b.npz",
+      "sha256": "4876a14d39efcf3a0b92aed324ff931336a537d3cd9bc731f9a7baf2a8df03a6",
+      "size_bytes": 1101733,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_500c4148c26b.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798300879
+  "updated_at": 1798301602
 }
