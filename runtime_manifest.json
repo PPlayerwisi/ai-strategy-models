@@ -475,19 +475,6 @@
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_0bd7ca563943.npz"
     },
     {
-      "agent_id": "np_ee318525cecd",
-      "name": "Lyra",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 3,
-      "rating": 1164.98,
-      "rating_deviation": 291.9461889193069,
-      "filename": "np_ee318525cecd.npz",
-      "sha256": "114f934f70fe1f6ae48e4f679bc61ed00649d75c0fbc7e65cc22b2c3d028096d",
-      "size_bytes": 1105761,
-      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_ee318525cecd.npz"
-    },
-    {
       "agent_id": "np_c5e3a693980b",
       "name": "Pioneer",
       "training_group": "1v1",
@@ -629,8 +616,21 @@
       "sha256": "0d25a36c5767e327f48d18695e4ab79f22718778dad6bc8dd2880dda98e1f37a",
       "size_bytes": 1104076,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_263b0e7951bc.npz"
+    },
+    {
+      "agent_id": "np_ee318525cecd",
+      "name": "Lyra",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 4,
+      "rating": 1203.46,
+      "rating_deviation": 266.63686430620277,
+      "filename": "np_ee318525cecd.npz",
+      "sha256": "234adbcbc665f40b27a49899642151ff8b1847d9258f5d4b96206fc220336642",
+      "size_bytes": 1108275,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_ee318525cecd.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798295216
+  "updated_at": 1798296146
 }
