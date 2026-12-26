@@ -591,19 +591,6 @@
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_2e019b24bf52.npz"
     },
     {
-      "agent_id": "np_373f44d64120",
-      "name": "Atlas",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 31,
-      "rating": 1254.6,
-      "rating_deviation": 141.33244566621744,
-      "filename": "np_373f44d64120.npz",
-      "sha256": "5cda089b3f088bdcd621de6e840673060c2a7e717bc3a9da944c749725669b86",
-      "size_bytes": 1113926,
-      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_373f44d64120.npz"
-    },
-    {
       "agent_id": "np_411869bea22b",
       "name": "Sable",
       "training_group": "1v1",
@@ -628,8 +615,21 @@
       "sha256": "71dcaac487d7d1aeb3a258691aedde0b26c3dff0115dd11d9813eb7cfc2a8110",
       "size_bytes": 1115488,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_812f166ba134.npz"
+    },
+    {
+      "agent_id": "np_373f44d64120",
+      "name": "Atlas",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 33,
+      "rating": 1285.53,
+      "rating_deviation": 133.04139689483233,
+      "filename": "np_373f44d64120.npz",
+      "sha256": "a03a301ad76e422138248b544c58d044e50d805d28c59c0b3cb0e99b208bf1bf",
+      "size_bytes": 1114017,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_373f44d64120.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798288470
+  "updated_at": 1798292668
 }
