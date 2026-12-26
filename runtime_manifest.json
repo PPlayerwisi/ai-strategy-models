@@ -284,18 +284,6 @@
       "size_bytes": 1098387
     },
     {
-      "agent_id": "np_37653d8c6e88",
-      "name": "Sirocco",
-      "training_group": "4p",
-      "training_players": 4,
-      "checkpoint_version": 0,
-      "rating": null,
-      "rating_deviation": null,
-      "filename": "np_37653d8c6e88.npz",
-      "sha256": "732d369fbd6b3f456897f91d7599a3b24576573728688885d9fb12ebb3926d46",
-      "size_bytes": 1098390
-    },
-    {
       "agent_id": "np_52aed30efce4",
       "name": "Iris",
       "training_group": "4p",
@@ -631,8 +619,21 @@
       "sha256": "03c071147da33d1c49ecf781f7eff79b23b265696b75f0f656a5e8f095e3256d",
       "size_bytes": 1107935,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_79c600ac36fd.npz"
+    },
+    {
+      "agent_id": "np_37653d8c6e88",
+      "name": "Sirocco",
+      "training_group": "4p",
+      "training_players": 4,
+      "checkpoint_version": 1,
+      "rating": null,
+      "rating_deviation": null,
+      "filename": "np_37653d8c6e88.npz",
+      "sha256": "207918367b6c42901d07040dfc9314964c30d1acc4e8c3fd7463bd2af4701b97",
+      "size_bytes": 1101150,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_37653d8c6e88.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798299456
+  "updated_at": 1798299459
 }
