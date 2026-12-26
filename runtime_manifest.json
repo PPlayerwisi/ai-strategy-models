@@ -439,19 +439,6 @@
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_0bd7ca563943.npz"
     },
     {
-      "agent_id": "np_c5e3a693980b",
-      "name": "Pioneer",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 3,
-      "rating": 1132.24,
-      "rating_deviation": 300.9056547907,
-      "filename": "np_c5e3a693980b.npz",
-      "sha256": "2e4cbbafbc9ae92dd7ba0feccd33c9e5028cb03046e8641a1845113dbffbb9a5",
-      "size_bytes": 1102167,
-      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_c5e3a693980b.npz"
-    },
-    {
       "agent_id": "np_6ad8ece50247",
       "name": "Quasar",
       "training_group": "1v1",
@@ -632,8 +619,21 @@
       "sha256": "207918367b6c42901d07040dfc9314964c30d1acc4e8c3fd7463bd2af4701b97",
       "size_bytes": 1101150,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_37653d8c6e88.npz"
+    },
+    {
+      "agent_id": "np_c5e3a693980b",
+      "name": "Pioneer",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 4,
+      "rating": 1080.5,
+      "rating_deviation": 279.004688777071,
+      "filename": "np_c5e3a693980b.npz",
+      "sha256": "f9cc8c0cb1c9c610be8427e553ae15c9cf5a204c5b79263272caaf81f0cd0917",
+      "size_bytes": 1104470,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_c5e3a693980b.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798299466
+  "updated_at": 1798300259
 }
