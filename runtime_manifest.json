@@ -116,18 +116,6 @@
       "size_bytes": 1104680
     },
     {
-      "agent_id": "np_33415d691f13",
-      "name": "Arbor",
-      "training_group": "1v1",
-      "training_players": 2,
-      "checkpoint_version": 1,
-      "rating": 1151.57,
-      "rating_deviation": 310.1400755399006,
-      "filename": "np_33415d691f13.npz",
-      "sha256": "92fbe0b3b5f237e3bc6852747220ca1095a8826307c2942095b44f13397eb2c3",
-      "size_bytes": 1101647
-    },
-    {
       "agent_id": "np_500c4148c26b",
       "name": "Zephyr",
       "training_group": "4p",
@@ -628,8 +616,21 @@
       "sha256": "a03a301ad76e422138248b544c58d044e50d805d28c59c0b3cb0e99b208bf1bf",
       "size_bytes": 1114017,
       "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_373f44d64120.npz"
+    },
+    {
+      "agent_id": "np_33415d691f13",
+      "name": "Arbor",
+      "training_group": "1v1",
+      "training_players": 2,
+      "checkpoint_version": 2,
+      "rating": 1151.57,
+      "rating_deviation": 310.1400755399006,
+      "filename": "np_33415d691f13.npz",
+      "sha256": "336887366e6fa3ddc6bbe92688e2048b8946a8d6de54252dad69adb9576459d3",
+      "size_bytes": 1102118,
+      "download_url": "https://raw.githubusercontent.com/PPlayerwisi/ai-strategy-models/models-hub/np_33415d691f13.npz"
     }
   ],
   "skipped": [],
-  "updated_at": 1798292668
+  "updated_at": 1798294542
 }
